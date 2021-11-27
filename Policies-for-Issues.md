@@ -17,10 +17,10 @@ Likes:
 Dislikes:
 * Sometimes need longer to work on projects, Monday deliveries therefore allow for more time/attention to detail
 
-### **How have you started your Scrum Board?**
+### **Scrum Board Plan**
 * Using Conbon board
 * Issues split up per person with checkboxes based on requirements for each assignment
 
-### **Great examples of Scrum Team Management you have done or have viewed?**
+### **Great examples of Scrum Team Management**
 
-### **What actions should we take in Tri 2 to get better at management of Issues?**
+### **Managing Issues**
