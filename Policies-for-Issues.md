@@ -22,5 +22,13 @@ Dislikes:
 * Issues split up per person with checkboxes based on requirements for each assignment
 
 ### **Great examples of Scrum Team Management**
+* Break down large tasks into smaller segments
+* Assign issues to person responsible for task
+https://docs.github.com/en/issues/trying-out-the-new-projects-experience/best-practices-for-managing-projects 
 
 ### **Managing Issues**
+* Scrum master will create issues for each team member based on assignment
+* This will be done during planning meeting on Mondays (updated throughout the week)
+* Checkboxes created for each task which will be "checked off" by inidivudal member
+https://docs.github.com/en/issues/tracking-your-work-with-issues/about-task-lists
+* Scrum master will organize issues into columns based on "To do", "In Progress", "Teacher Review", and "Done" 
