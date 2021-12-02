@@ -1,6 +1,6 @@
 Theme: overall earth tones with interactive elements that attracts a users attention 
 
-_Everything needs to be extended to layouts so that this theme is consistent everywhere. Once extended, feel free to add anything to make the page nice. Guidelines are below_
+_Everything needs to be extended to layouts so that this theme is consistent everywhere. Once extended, feel free to add anything to make the page nice. Guidelines are below. DNHS WHA template will be used_
 
 Static/assets: 
 * all pictures are kept here 
