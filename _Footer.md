@@ -22,3 +22,7 @@ templates/minilabs: this is where all the class assignments go, no specific them
 templates/personal: this is where the about me pages go 
 * Random fact generator about yourself
 * Create a toggle between two different images of yourself
+
+
+Additional elements: 
+* node_modules will be used to create a SCSS file that will make uniformal changes throughout the website
