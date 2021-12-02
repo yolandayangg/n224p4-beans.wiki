@@ -17,7 +17,7 @@ templates/layouts: this is where all the main pages associated with are project 
 * Log-in page --> we need a database to store this information --> have done so by saving sign-ups in a google spreadsheet, but this isn't the best way to do that
 * Includes navbar incorporated a search bar
 
-templates/minilabs: this is where all the class assignments go 
+templates/minilabs: this is where all the class assignments go, no specific theme necessary 
 
 templates/personal: this is where the about me pages go 
 * Random fact generator about yourself
