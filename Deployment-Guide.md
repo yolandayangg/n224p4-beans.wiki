@@ -1,3 +1,73 @@
 Deployment Guide:
 
 1) Obtain Hardware
+
+Raspberry Pi or AWS is suitable
+We are choosing Raspberry Pi Canakit 4.
+Set up the hardware at home
+
+
+
+2) Git Setup
+
+We need to set up our virtual environment
+* Download VNC from internet for Raspberry Pi.
+
+In terminal, put in the following commands...
+
+pi@raspberrypi:~ $ sudo apt update; sudo apt upgrade
+
+pi@raspberrypi:~ $ sudo apt install python3-pip nginx
+
+pi@raspberrypi:~ $ sudo pip3 install virtualenv
+
+pi@raspberrypi:~ $ cd ~
+
+For the next couple commands, replace 'flask-idea-homesite' with the name of the repository
+
+pi@raspberrypi:~ $ git clone https://github.com/nighthawkcoders/flask-idea-homesite
+
+pi@raspberrypi:~ $ cd ~/flask-idea-ho
+
+
+
+3) Link Flask and Python to our virtual environment, which included installing pip packages
+
+* The rest of the terminal commands from here on out are available on the deployment guide in csp.nighthawkcodingsociety.com
+
+We may also need to install a requirements.txt
+Once we set up python virtual environment, make sure that you replace 'main.py' with another name
+
+Test the run of Python in browser (more details on [this page](https://csp.nighthawkcodingsociety.com/y2022/deploy)
+
+
+
+4) Gunicorn
+
+
+Run this in terminal: (homesite) pi@raspberrypi:~/flask-idea-homesite $ homesite/bin/gunicorn --bind 0.0.0.0:5000 main:app
+Test the gunicorn in browser, and look on nighthawkcsp to see how to get out of virtualnev and get to home directory
+
+
+
+5) Create System Files (Gunicorn + Nginx)
+Build the Gunicorn configuration file in terminal (with commands from nighthawkcsp)
+
+Build the Nginx configuration file by putting the commands in terminal (Remember to change server name!)
+
+Validate the Gunicorn and Nginx configuartion files and enable the web application service permanently.
+
+
+
+
+5) Public domain/ Port forwarding
+* freenom.com : register your public ip address to a unique domain (must match nginx config. files)
+* Forward web app onto Raspberry Pi to go on internet (public IP connects to private IP)
+
+
+6) Certbot
+Certificate for web security
+
+
+
+After these steps are all done, you can periodically update your website after edits by pulling from github, updating dependencies, and restarting the service file.
