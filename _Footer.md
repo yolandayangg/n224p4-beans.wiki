@@ -15,6 +15,7 @@ templates/layouts: this is where all the main pages associated with are project 
 * A game to test knowledge of personality types in general -->  like a jeopardy, should be interactive and let the users gain more knowledge
 * Each information page should have a random facts generator that displays personalized things like study methods, clothes to wear, etc. based on results for each personality type 
 * Log-in page --> we need a database to store this information --> have done so by saving sign-ups in a google spreadsheet, but this isn't the best way to do that
+* Includes navbar incorporated a search bar
 
 templates/minilabs: this is where all the class assignments go 
 
