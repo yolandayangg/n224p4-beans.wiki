@@ -69,5 +69,8 @@ Validate the Gunicorn and Nginx configuartion files and enable the web applicati
 Certificate for web security
 
 
+Frequency:
+
 
 After these steps are all done, you can periodically update your website after edits by pulling from github, updating dependencies, and restarting the service file.
+-Have all group members push changes to Github at a certain time (probably around 6 pm on Thursday evening), and deploy
