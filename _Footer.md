@@ -17,6 +17,22 @@ templates/layouts: this is where all the main pages associated with are project 
 * Log-in page --> we need a database to store this information --> have done so by saving sign-ups in a google spreadsheet, but this isn't the best way to do that
 * Includes navbar incorporated a search bar
 
+templates/aboutme
+* Create an html file and name it to your name for your about me page (each scrum team member should have a file with their own name) 
+* Extend to layouts! This should be the first step taken 
+* Follow Nayana's template for general formatting. No strict requirements because About Me pages should be customized to members' tastes, but the following should be kept in mind: 
+   * Put everything in {% block content %} but use comments to separate different sections of the page (such as the pictures, toggle, links to 
+     journals)  
+   * Boot strap is used to create a layout with three pictures. The use of this is optional, but it adds a more aesthetic and organized layout to your 
+     page 
+   * Always use earth tone colors. These include green, brown, and white
+   * Font should be gilroy serif --> size depends based one whether it is a heading or content 
+   * A link or button can be used to direct to journal pages
+
+
+
+
+
 templates/minilabs: this is where all the class assignments go, no specific theme necessary, but please extend to base for consistency 
 
 templates/personal: this is where the about me pages go 
