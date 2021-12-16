@@ -81,3 +81,18 @@ Sequence for deployment:
 3)Nayana
 4)Yolanda
 5)Natalie
+
+Branching procedure
+
+a. creating a branch: On GitHub.com, navigate to the main page of the repository; Optionally, if you want to create your new branch from a branch other than the default branch for the repository, click  NUMBER branches then choose another branch
+
+b. Click the branch selector menu and type a unique name for your new branch, then select Create branch.
+
+How to merge a branch
+
+a. In GitHub Desktop, use the  Current Branch drop-down, and select the local branch you want to update; click Fetch origin to check for commits on the remote branch
+
+b. To pull any commits from the remote branch, click Pull origin or Pull origin with rebase.
+
+c. Resolve any merge conflicts in your preferred way, using a text editor, the command line, or another tool.
+
