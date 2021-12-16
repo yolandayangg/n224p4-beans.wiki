@@ -75,12 +75,7 @@ Frequency:
 After these steps are all done, you can periodically update your website after edits by pulling from github, updating dependencies, and restarting the service file.
 -Have all group members push changes to Github at a certain time (probably around 6 pm on Thursday evening), and deploy
 
-Sequence for deployment:
-1) Mahima
-2) Shruti
-3)Nayana
-4)Yolanda
-5)Natalie
+
 
 Branching procedure
 
@@ -96,3 +91,45 @@ b. To pull any commits from the remote branch, click Pull origin or Pull origin 
 
 c. Resolve any merge conflicts in your preferred way, using a text editor, the command line, or another tool.
 
+
+
+Update Procedure:
+1) Access Raspberry Pi through VNC viewer
+2) Open terminal
+3) Command: git pull
+
+Scrum Team member sequence for pushing code:
+1) Mahima
+2) Shruti
+3)Nayana
+4)Yolanda
+5)Natalie
+
+Nginx Config:
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name personalityparlor.cf 104.35.26.41:8000;
+
+    location / {
+        include proxy_params;
+        proxy_pass http://unix:/home/pi/n224p4-beans/beans.sock;
+    }
+}
+
+Service Config:
+
+[Unit]
+Description=Gunicorn instance to serve homesite web project
+After=network.target
+
+[Service]
+User=pi
+Group=www-data
+WorkingDirectory=/home/pi/n224p4-beans
+Environment="PATH=/home/pi/n224p4-beans/bin"
+ExecStart=/home/pi/n224p4-beans/beans/bin/gunicorn --workers 3 --bind unix:beans.sock -m 007 main:app
+
+[Install]
+WantedBy=multi-user.target
