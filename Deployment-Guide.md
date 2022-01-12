@@ -133,3 +133,9 @@ ExecStart=/home/pi/n224p4-beans/beans/bin/gunicorn --workers 3 --bind unix:beans
 
 [Install]
 WantedBy=multi-user.target
+
+
+Issues with Deployment:
+
+New python modules like SQL Alchemy and CRUD, etc are not transferring to RPi
+-Make sure you have those modules installed in Intellij and do pip install
