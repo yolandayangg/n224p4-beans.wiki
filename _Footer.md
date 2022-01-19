@@ -32,7 +32,6 @@ templates/aboutme
 
 
 
-
 templates/minilabs: this is where all the class assignments go, no specific theme necessary, but please extend to base for consistency 
 
 templates/personal: this is where the about me pages go 
