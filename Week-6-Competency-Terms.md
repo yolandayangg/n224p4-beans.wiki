@@ -1,6 +1,7 @@
 **1. Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression, Metadata**
 * Binary: Number system based on only 2 numbers: 0 and 1. It is a base 2 system. 0 represents ‘off’ and 1 represents ‘on’. Each ‘place value’ in a binary number increases by powers of 2. For example, in an 8 bit binary number, you can have 256 possible values. Almost all computer data is represented in binary
 * Bit: A binary digit, smallest unit of data
+![Code segment](https://drive.google.com/file/d/1DHb-i5SOnUe5-7fMbo4pygejZuFYMErj/view?usp=sharing)
 * Nibble: 4 bits, or half of a byte. Sometimes programmers use half a byte, or a nibble, to store some data and use another nibble for more data, making programming faster.
 * Byte: 8 bits, a unit. Can be used to encode a single number, character, or even color
 * Lossless: Original data can be perfectly recovered from data compression
