@@ -27,7 +27,7 @@ Examples: FTP, Telnet, SNMP
 * HTTP: Hypertext Transfer Protocol → application-layer protocol that helps transmit hypermedia documents including HTML → helps with communication that occurs between web browsers/servers 
 Examples: baking + investment + e-commerce websites require logging in and prefer secure sites, and so use HTTP 
 * GET: requests for data from a web server, some examples being HTML pages or CSS files [Code](https://drive.google.com/file/d/14zgLmnJ5z84iqHdrVGulBasjQ_rdhpSY/view?usp=sharing)
-* POST: Data is being delivered to a web browser, such as when a user fills out a form with information or sign up for something 
+* POST: Data is being delivered to a web browser, such as when a user fills out a form with information or sign up for something [Code](https://drive.google.com/file/d/1qTMQK4RcUnCiitrUGLB4niSofHBZ9tRa/view?usp=sharing)
 
 **4. MVC, CRUD, FETCH, Async, REST, API/Library**
 * MVC: Model - View - Controller: a way to organize your code
