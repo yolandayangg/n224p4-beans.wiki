@@ -85,7 +85,8 @@ L.reverse()
 print(L)
 This code reversed the list
 * Object: integrates code and data; correspond to things in the real world.
-**6. Procedures/Functions, Data/procedural Abstraction (Yolanda):**
+
+**6. Procedures/Functions, Data/procedural Abstraction:**
 * Procedures/functions: group of programming instructions; you can use these instructions again and again without having to rewrite the code
 def summing_machine(first_number, second_number):
 	value = first_number + second_number
@@ -97,7 +98,8 @@ print (answer)
 print (answer + 1)
 * Data/procedural Abstraction: practice of organizing algorithms that could be invoked by name
 Ex. sqrt(x) encapsulates the algorithm for calculation the square root of x
-**7. Sort, Search-Linear/Binary, Blueprints (Shruti)**
+
+**7. Sort, Search-Linear/Binary, Blueprints**
 * Sort: puts elements in list of order 
 Example: builds array one element at a time by removing one element, finding the correct location, and placing it there
 * Linear Search: method to find an element within a list by sequentially checking each element of a list until the match has been found
