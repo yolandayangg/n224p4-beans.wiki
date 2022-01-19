@@ -1,7 +1,7 @@
 **1. Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression, Metadata**
 * Binary: Number system based on only 2 numbers: 0 and 1. It is a base 2 system. 0 represents ‘off’ and 1 represents ‘on’. Each ‘place value’ in a binary number increases by powers of 2. For example, in an 8 bit binary number, you can have 256 possible values. Almost all computer data is represented in binary
 [Code](https://drive.google.com/file/d/1DHb-i5SOnUe5-7fMbo4pygejZuFYMErj/view?usp=sharing)
-* Bit: A binary digit, smallest unit of data
+* Bit: A binary digit, smallest unit of data [Binary Math Conversions](https://drive.google.com/file/d/1IuGETH9lhkzflPdq6SybuLkD0II0mGXo/view?usp=sharing)
 * Nibble: 4 bits, or half of a byte. Sometimes programmers use half a byte, or a nibble, to store some data and use another nibble for more data, making programming faster.
 * Byte: 8 bits, a unit. Can be used to encode a single number, character, or even color
 * Lossless: Original data can be perfectly recovered from data compression
@@ -26,7 +26,7 @@ Ex: telephone networks or the internet
 Examples: FTP, Telnet, SNMP
 * HTTP: Hypertext Transfer Protocol → application-layer protocol that helps transmit hypermedia documents including HTML → helps with communication that occurs between web browsers/servers 
 Examples: baking + investment + e-commerce websites require logging in and prefer secure sites, and so use HTTP 
-* GET: requests for data from a web server, some examples being HTML pages or CSS files 
+* GET: requests for data from a web server, some examples being HTML pages or CSS files [Code](https://drive.google.com/file/d/14zgLmnJ5z84iqHdrVGulBasjQ_rdhpSY/view?usp=sharing)
 * POST: Data is being delivered to a web browser, such as when a user fills out a form with information or sign up for something 
 
 **4. MVC, CRUD, FETCH, Async, REST, API/Library**
