@@ -41,6 +41,35 @@ Examples: baking + investment + e-commerce websites require logging in and prefe
 
 **5. OOP, Class, Attribute, Method, Object**
 * OOP (Object-oriented programming): a computer programming model that organizes software design around data rather than logic
+class Dog {
+   constructor(name, birthday) {
+       this.name = name;
+       this.birthday = birthday;
+   }
+ 
+   //Declare private variables
+   _attendance = 0;
+ 
+   getAge() {
+       //Getter
+       return this.calcAge();
+   }
+ 
+   calcAge() {
+       //calculate age using today's date and birthday
+       return Date.now() - this.birthday;
+   }
+  
+   bark() {
+       return console.log("Woof!");
+   }
+ 
+   updateAttendance() {
+       //add a day to the dog's attendance days at the petsitters
+       this._attendance++;
+   }
+}
+
 * Class: written by a programmer in a defined structure to create an object in OOP. Defines properties common to all objects of one type
 * Attribute: a specification that defines a property of an object; refers to set or specific value for a given instance. Generally a property of a property
 [Serializable]
