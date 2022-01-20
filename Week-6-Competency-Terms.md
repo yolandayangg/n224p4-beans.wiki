@@ -36,8 +36,8 @@ Examples: baking + investment + e-commerce websites require logging in and prefe
 * Controller: where we set up routes and direct traffic between Model and View.   Receiving request header, formatting response JSON, and handling success/errors are responsibilities of control.
 * CRUD: Create, Read, Update, Delete
 * Fetch: allow loading information between JavaScript and backend to occur without waiting for result, an asynchronous operation.  Another benefit of fetch and JavaScript is to allow a page update without a page refresh.  
-* Async: 
-* REST:
+* Async: refers to the occurrence of events independent of the main program flow and ways to deal with such events
+* REST: when you make the database yourself, opposite of a rapid API. (joke and covid API are example of this) 
 * API/Library: meaning the functions/methods in a library that you can call to ask it to do things for you - the interface to the library. Those were the developer needs to import or reference a library of code or binary functions before the application can interact with the API. 
 
 **5. OOP, Class, Attribute, Method, Object**
