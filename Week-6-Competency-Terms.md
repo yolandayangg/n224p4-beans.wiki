@@ -38,7 +38,7 @@ Examples: baking + investment + e-commerce websites require logging in and prefe
 * Fetch: allow loading information between JavaScript and backend to occur without waiting for result, an asynchronous operation.  Another benefit of fetch and JavaScript is to allow a page update without a page refresh [Code](https://docs.google.com/document/d/1VpbEHz9F5uU7oNBTCHNqiVz3fguOdxMsP8mWgjtyfMY/edit) 
 * Async: refers to the occurrence of events independent of the main program flow and ways to deal with such events
 * REST: when you make the database yourself, opposite of a rapid API. (joke and covid API are example of this) 
-* API/Library: meaning the functions/methods in a library that you can call to ask it to do things for you - the interface to the library. Those were the developer needs to import or reference a library of code or binary functions before the application can interact with the API. 
+* API/Library: meaning the functions/methods in a library that you can call to ask it to do things for you - the interface to the library. Those were the developer needs to import or reference a library of code or binary functions before the application can interact with the API [Code](https://docs.google.com/document/d/1KAmytTe4OF_flQCMzpwCOq1ld5DXc9e9oqV8_sAp4TY/edit)
 
 **5. OOP, Class, Attribute, Method, Object**
 * OOP (Object-oriented programming): a computer programming model that organizes software design around data rather than logic
