@@ -30,12 +30,12 @@ Examples: baking + investment + e-commerce websites require logging in and prefe
 * POST: Data is being delivered to a web browser, such as when a user fills out a form with information or sign up for something [Code](https://drive.google.com/file/d/1qTMQK4RcUnCiitrUGLB4niSofHBZ9tRa/view?usp=sharing)
 
 **4. MVC, CRUD, FETCH, Async, REST, API/Library**
-* MVC: Model - View - Controller: a way to organize your code
-* Model: corresponds to all of the data-related logic that the user works with, can either represent the data that can be transferred between View and Controller, function is where we retrieve data. 
+* MVC: Model - View - Controller: a way to organize your code 
+* Model: corresponds to all of the data-related logic that the user works with, can either represent the data that can be transferred between View and Controller, function is where we retrieve data.[Code] (https://github.com/yolandayangg/n224p4-beans/blob/main/model.py) 
 * View: used for all the UI logic of the application, is where we use a form to search the data (HTML/JavaScript).  The Javascript includes a fetch for sending data from User to Backend. 
-* Controller: where we set up routes and direct traffic between Model and View.   Receiving request header, formatting response JSON, and handling success/errors are responsibilities of control.
-* CRUD: Create, Read, Update, Delete
-* Fetch: allow loading information between JavaScript and backend to occur without waiting for result, an asynchronous operation.  Another benefit of fetch and JavaScript is to allow a page update without a page refresh.  
+* Controller: where we set up routes and direct traffic between Model and View.   Receiving request header, formatting response JSON, and handling success/errors are responsibilities of control. [Code] (https://docs.google.com/document/d/19wrEG4trIScpAdW-6XuFKkFDgoY2b5njjA-_i8rfPdY/edit) 
+* CRUD: Create, Read, Update, Delete [Code] (https://docs.google.com/document/d/1aMyoYusyZHzvlLyiOzHrgVBj4JTBdvi5UCu3biGxTCY/edit) 
+* Fetch: allow loading information between JavaScript and backend to occur without waiting for result, an asynchronous operation.  Another benefit of fetch and JavaScript is to allow a page update without a page refresh. [Code] (https://docs.google.com/document/d/1VpbEHz9F5uU7oNBTCHNqiVz3fguOdxMsP8mWgjtyfMY/edit) 
 * Async: refers to the occurrence of events independent of the main program flow and ways to deal with such events
 * REST: when you make the database yourself, opposite of a rapid API. (joke and covid API are example of this) 
 * API/Library: meaning the functions/methods in a library that you can call to ask it to do things for you - the interface to the library. Those were the developer needs to import or reference a library of code or binary functions before the application can interact with the API. 
