@@ -17,7 +17,7 @@ Written Response
 * Description of input and output of program: The inputs are given for the user to select what problem type between multiplication or division. After they select , there are multiple inputs where they provide the best answer for the question that is written on the screen. The outputs include the math problem that is displayed, results from the user’s response, and the final score based on the number correct or incorrect answers. 
 Code Segments
 * Code Example of Data stored in list:
-
+![Image](https://docs.google.com/document/d/1LAR64R_KJ64VZJdCOH4ntTXyZS3zGnLBBowb2Ox60Rw/edit?usp=sharing)
 * Name of list used: first_number which stores the first number in the problem and second_number which stores the second number in the program. Both the store values used in the math problems. 
 * Benefits of using list in this program: the lists are useful because they can store all the values in one variable without needing individual variables. The loop also allows for the program to expand without having to repetitively write the same program sequence multiple times. The lists can also be easily inserted or removed without complete reorganization of the structure, unlike an array. 
 Code segments
