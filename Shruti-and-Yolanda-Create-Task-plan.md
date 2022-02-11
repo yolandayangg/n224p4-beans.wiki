@@ -33,3 +33,8 @@ The two calls are M and D; the first being M and the second being D, because D i
 
 The second call passes the letter D. It essentially works the same as M, but the selection statement will execute the else clause because D is not M. The code will print a divide (/) operator and calculate the answer by dividing a value from the first_number list and a value from the second_number list. At the end of the five problems, the program will print the number of answers the user got correct as well as the percentage it corresponds to.
 
+**Submission:**
+
+ONE program file (Python or JS)
+One-minute runtime video with NO talking, only captions
+Short-answer questions, where you explain which parts of code meet requirements
