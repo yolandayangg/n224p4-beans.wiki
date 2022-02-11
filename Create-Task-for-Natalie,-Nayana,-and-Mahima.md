@@ -15,9 +15,11 @@ Pictures of the location will be displayed through show(), which is possible thr
 
 **Collection Type Use:**
 * A list will be used to have a set of locations that are to be recommended to the user based on the age and personality type they input 
--- The benefit of using a list in the program is it is able to store one variable, without needed each separate individual variable. The for loop also allows for the program to run smoothly and expand as you do not have to write the same sequence, multiple times. 
+* The benefit of using a list in the program is it is able to store one variable, without needed each separate individual variable. The for loop also allows for the program to run smoothly and expand as you do not have to write the same sequence, multiple times. 
 
 
 **Procedure:**
 * Use a series of ‘if’, ‘else’ statements (conditionals) to display different results with specific location recommendations for different ages and personality types. This displays selection, since 
+
+Code Example: [Image](https://docs.google.com/document/d/1ew4YfhNNMjI6TASqKbZd7GERYbbJkBOCZmr5ES_ppC4/edit) 
 
