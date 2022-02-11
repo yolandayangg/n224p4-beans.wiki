@@ -2,6 +2,8 @@
 
 This program will portray vacation suggestions based on your age and personality type. There are many different personality types that can cause conflict within each other. It is important in this day and age that people of different personality types (Personality type A,B,C or X) are separated from each other to make people more comfortable. We created a program that allows for people of different personality types to be able to be themselves, while surrounded by people who share the same interests.  
 
+Functionality of the Program: this program includes a box to put your age, and a box to put your personality type and as a result they will be shown a box of where they should visit/vacation. 
+
 **Instruction for Input:**
 * The user will choose their personality type from a drop down (they know this by taking the Personality Type Quiz on our website)
 * The user will enter their age in a text-box 
@@ -13,7 +15,9 @@ Pictures of the location will be displayed through show(), which is possible thr
 
 **Collection Type Use:**
 * A list will be used to have a set of locations that are to be recommended to the user based on the age and personality type they input 
+-- The benefit of using a list in the program is it is able to store one variable, without needed each separate individual variable. The for loop also allows for the program to run smoothly and expand as you do not have to write the same sequence, multiple times. 
 
 
 **Procedure:**
 * Use a series of ‘if’, ‘else’ statements (conditionals) to display different results with specific location recommendations for different ages and personality types. This displays selection, since 
+
