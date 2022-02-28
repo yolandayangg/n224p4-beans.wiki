@@ -14,7 +14,7 @@ Diego', 'Hawaii', 'Sedona', 'Amsterdam', 'Seoul'  ]
 
 B. print (vacaylist[0], vacaylist[2]) This code will be displayed if there the user input an age over 30 years old. The vaction spots would be taken from element 0 and 2. 
 
-C. The name of the list that identify the elements is vacaylist
+C. The name of the list that identify the elements is vacaylist. Vacaylist holds all of the different vacation spots. 
 
 D. The elements within the list are various vacation destination's the user may receive.  
 
