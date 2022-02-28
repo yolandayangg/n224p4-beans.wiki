@@ -12,7 +12,7 @@ vacaylist = ['New York City', 'Tokyo', 'Los
 Angeles', 'Paris', 'San 
 Diego', 'Hawaii', 'Sedona', 'Amsterdam', 'Seoul'  ]
 
-B. print (vacaylist[0], vacaylist[2])
+B. print (vacaylist[0], vacaylist[2]) This code will be displayed if there the user input an age over 30 years old. The vaction spots would be taken from element 0 and 2. 
 
 C. The name of the list that identify the elements is vacaylist
 
@@ -26,7 +26,7 @@ A. (pt) == 'A':
               print (vacaylist[0], vacaylist[2])
             else:
                print(vacaylist[1]) 
-Here the code is showing an algorithm that demonstrates sequencing, selection and iteration. 
+Here the code is showing an algorithm that demonstrates sequencing, selection and iteration. By using an if else statment we were able to display that if the user is older than 30, they will be shown a vacation spot from element 0 or 2, but if they are younger than 30 they will be shown a destination from element 1. 
 
 B. # Instant start = Instant.now();  // time capture -- start
         self.sortV()
