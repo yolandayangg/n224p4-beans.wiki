@@ -38,5 +38,11 @@ output: correct/incorrect
 **Submission:**
 
 ONE program file (Python or JS)
+
+https://user-images.githubusercontent.com/89219568/156052802-0d32b604-c94d-425c-8644-3e9889bd207b.mp4
+
+
 One-minute runtime video with NO talking, only captions
 Short-answer questions, where you explain which parts of code meet requirements
+
+
